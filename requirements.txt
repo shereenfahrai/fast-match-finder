@@ -1,0 +1,5 @@
+# HTTP client for async web requests
+aiohttp>=3.13.0
+
+# Fast fuzzy string matching
+rapidfuzz>=3.0.0
